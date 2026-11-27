@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ConsumoCombustible.Views.RendimientoPage"
+             Title="Consumo de combustible">
+
+	<VerticalStackLayout Padding="20" Spacing="12">
+
+		<Label Text="Kilómetros recorridos" />
+		<Entry Text="{Binding Km}" Keyboard="Numeric" />
+
+		<Label Text="Litros consumidos" />
+		<Entry Text="{Binding Litros}" Keyboard="Numeric" />
+
+		<Button Text="Calcular rendimiento" Command="{Binding CalcularCommand}" />
+
+		<Label Text="{Binding Mensaje}" TextColor="Red" />
+		<Label Text="{Binding RendimientoTexto, StringFormat='Rendimiento: {0}'}" FontSize="20" />
+		<Label Text="{Binding Nivel, StringFormat='Nivel: {0}'}" FontSize="20" />
+
+	</VerticalStackLayout>
+</ContentPage>
